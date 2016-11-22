@@ -12,8 +12,7 @@ This is the current version of the CO-pRF framework and is implemented as a matl
 
 The current version provides:
 * Routines to efficiently estimate visual pRF measures from fMRI data
-* Option to estimate pRF measures using a choice of two different pRF models - the original pRF model of 
-% Dumoulin and Wandell (2008) or the extended CSS-pRF model from Kay et al. (2013).
+* Option to estimate pRF measures using a choice of two different pRF models - the original pRF model of Dumoulin and Wandell (2008) or the extended CSS-pRF model from Kay et al. (2013).
 
 Future releases will:
 * Add additional receptive field shapes available for visual pRF estimations
