@@ -26,7 +26,7 @@ Future releases will:
 
 Download the COpRF files and add the download folder and subfolders to the matlab path.
 
-To see the basic setup and running of the toolbox on synthetic data you can try the examples scripts found at:
+To see the basic setup and running of the toolbox on synthetic data you can try the example script found at:
 
 > COpRF\Examples\COpRF_example1_SyntheticData.m
 
