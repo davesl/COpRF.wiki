@@ -6,7 +6,8 @@ The COpRF toolbox provides an efficient and robust way to estimate population re
 > Slater D., Melie-Garcia L., Adaszewski S., Lutti A., Kay K., Draganski B., Kherif F., 2016.  
 > (In preparation)
 
-## *** Release 1.1 - 22/11/2016 ***
+
+### *** Release 1.1 - 22/11/2016 ***
 This is the current version of the CO-pRF framework and is implemented as a matlab toolbox.
 
 The current version provides:
