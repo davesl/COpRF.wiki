@@ -30,7 +30,7 @@ To see the basic setup and running of the toolbox on synthetic data you can try 
 
 > COpRF\Examples\COpRF_example1_SyntheticData.m
 
-## External toolboxes
+## External Toolboxes
 All required functions to run COpRF are included within the COpRF toolbox package. Here we make reference to the external packed used within the release.
 
 ### knkutils
@@ -45,7 +45,3 @@ We make use of the highly efficient optimization routines implemented as part of
 
 > http://spams-devel.gforge.inria.fr/downloads.html
  
-
-
-
-
