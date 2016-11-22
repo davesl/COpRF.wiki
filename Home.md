@@ -24,5 +24,13 @@ Future releases will:
 
 ## Install dependencies
 
-### 
+### SPArse Modeling Software (SPAMS)
+
+We make use of the highly efficient optimization routines implemented as part of the SPAMS software package. Complied `mexLasso` functions are included as part of the COpRF toolbox. If you enounter any errors related to the `mexLasso` function when running the toolbox you can download the matlab source code and compile on your system. The SPAMS toolbox can be found here:
+
+> http://spams-devel.gforge.inria.fr/downloads.html
+ 
+
+
+
 
