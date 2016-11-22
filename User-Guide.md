@@ -18,7 +18,7 @@ The full list of options and their descriptions can be found in `initCOpRF_optio
 
 ## Building a dictionary to suit your stimuli
 
-One crucial consideration of the convex optimized dictionary approach is that the proceedure will _only be able to estimate parameters within the range modelled within the dictionary_.
+One crucial consideration of the convex optimized dictionary approach is that the proceedure will _only be able to estimate parameters within the range modelled by the dictionary_.
 
 This can help to avoid wildly unrealistic parameter estimates (such as pRF centres vary far outside of the stimuli window) which can sometimes occur with nonlinear gradient descent algorithims. However it also means we need to be careful in building a dictionary which covers all realistic parameter values.
 
