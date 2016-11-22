@@ -2,7 +2,7 @@
 
 The COpRF toolbox provides an efficient and robust way to estimate population receptive field (pRF) measures from neuroimaging data. The toolbox is an implementation of the linear framework for Convex Optimized Population Receptive Field (COpRF) Mapping described here:
 
-`Slater D., Melie-Garcia L., Adaszewski S., Lutti A., Kay K., Draganski B., Kherif F., 2016. Convex Optimized Population Receptive Field (CO-pRF) Mapping. (In preparation)`
+> Slater D., Melie-Garcia L., Adaszewski S., Lutti A., Kay K., Draganski B., Kherif F., 2016. Convex Optimized Population Receptive Field (CO-pRF) Mapping. (In preparation)
 
 *** Release 1.1 ***
 
