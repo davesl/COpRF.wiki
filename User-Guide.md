@@ -24,7 +24,14 @@ This can help to avoid wildly unrealistic parameter estimates (such as pRF centr
 
 By default the `COpRF_options` will model a circular x-y grid out to 120% of the stimulus coverage with pRF sizes up to 64% of the stimulus diameter. Depending upon the visual angle covered in your experiment you may benefit from modifying these options.
 
-The following figure shows how pRF size increases with eccentricity across different human visual field maps. We want to ensure that the largest pRF sizes we model in the dictionary are bigger than those found in our structures of interest. If we imagine an experiment where we use stimuli 
+The following figure shows how pRF size increases with eccentricity across different human visual field maps. We want to ensure that the largest pRF sizes we model in the dictionary are bigger than those found in our structures of interest.
 
 ![pRF size vs. eccentricity in human visual cortex](http://www.cell.com/cms/attachment/2031742402/2048727379/gr1.jpg)
+
+Example: If we imagine an experiment where we use stimuli up to 10-degrees of visual angle then the largest pRF sizes we would expect (in TO2) would be about 15-degrees. This equates to 75% of the stimulus coverage (diameter). In practice the pRF model struggles to accurately map regions with eccentricies close to the edge of the stimuli as only a portion of the receptive field overlaps with the stimuli.
+
+For our data we have found that the default options work well for our purposes but play about with these options, particularly if you are intested in the difficult to map regions of lateral occipital cortex (LO-1/2, TO-1/2).
+
+
+
 
