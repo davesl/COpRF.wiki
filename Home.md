@@ -22,5 +22,7 @@ Future releases will:
 
 # Installation 
 
-Setup is straightforward and simply requires 
+## Install dependencies
+
+### 
 
