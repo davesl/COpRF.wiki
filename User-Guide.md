@@ -10,8 +10,21 @@ where `COpRF_options` would be the default set of COpRF options, `stimulis` is t
 
 ## Cutomising the COpRF options
 
-The default options will be loaded by running `initCOpRF_options.m`. These should suffice in the majority of cases but they can be customised to suit specific purposes. For example an increased number of rfsizes could be modelled to help improve the accuracy of this parameter estimation at the cost of some additional processing time. Other pRF parameters can be customised in a similar fashion. 
+The default options will be loaded by running `initCOpRF_options.m`. These should suffice in the majority of cases but they can be customised to suit specific purposes.
+
+For example an increased number of rfsizes could be modelled to help improve the accuracy of this parameter estimation at the cost of some additional processing time. This can be done by reducing the value of the `COpRF_options.SigmaScale` option. Other pRF parameters can be customised in a similar fashion. 
 
 The full list of options and their descriptions can be found in `initCOpRF_options.m`.
 
+## Building a dictionary to suit your stimuli
+
+One crucial consideration of the convex optimized dictionary approach is that the proceedure will _only be able to estimate parameters within the range modelled within the dictionary_.
+
+This can help to avoid wildly unrealistic parameter estimates (such as pRF centres vary far outside of the stimuli window) which can sometimes occur with nonlinear gradient descent algorithims. However it also means we need to be careful in building a dictionary which covers all realistic parameter values.
+
+By default the `COpRF_options` will model a circular x-y grid out to 120% of the stimulus coverage with pRF sizes up to 64% of the stimulus diameter. Depending upon the visual angle covered in your experiment you may benefit from modifying these options.
+
+The following figure shows how pRF size increases with eccentricity across different human visual field maps. We want to ensure that the largest pRF sizes we model in the dictionary are bigger than those found in our structures of interest. If we imagine an experiment where we use stimuli 
+
+![pRF size vs. eccentricity in human visual cortex](http://www.cell.com/cms/attachment/2031742402/2048727379/gr1.jpg)
 
